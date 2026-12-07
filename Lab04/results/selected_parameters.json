@@ -1,0 +1,12 @@
+{
+  "Perceptron": {
+    "alpha": 0.1,
+    "eta0": 0.001,
+    "penalty": "l2"
+  },
+  "MLP": {
+    "alpha": 0.0,
+    "learning_rate_init": 0.001,
+    "solver": "adam"
+  }
+}
